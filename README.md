@@ -21,27 +21,7 @@ The AI uses the **Minimax algorithm** to make optimal decisions. It evaluates al
 * Basic AI algorithms
 * Command Line / GUI (mention what you used)
 
-## ▶️ How to Run
 
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/your-username/your-repo-name.git
-   ```
-2. Navigate to the project folder:
-
-   ```bash
-   cd your-repo-name
-   ```
-3. Run the game:
-
-   ```bash
-   python main.py
-   ```
-
-## 📚 Learning Outcomes
-
-* Understanding of Minimax algorithm
 * Basics of decision-making in AI
 * Implementation of simple game logic
 
