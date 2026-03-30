@@ -32,5 +32,4 @@ The AI uses the **Minimax algorithm** to make optimal decisions. It evaluates al
 * Optimize AI performance
 
 ## 👨‍💻 Author
-
-Your Name
+Harsh Raj
